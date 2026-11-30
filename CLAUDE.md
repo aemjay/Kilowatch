@@ -16,7 +16,9 @@ Gilt für alles, was ins Repository oder zu GitHub geht: Code, Doku, Konzepte, B
 
 ## Strategische Steuerung
 
-Der Inhaber hat am 2026-11-30 eine Steuerungssitzung mit der strategischen Projektsteuerung beauftragt und im Auswahldialog „Verbindlich mit Grenzen (Recommended)“ gewählt. Diese Regel gilt erst, wenn der Inhaber sie in der PO-Sitzung selbst bestätigt hat und die Bestätigung mit Datum und Wortlaut in diesem Abschnitt steht. Fehlt der Eintrag, gilt die Regel nicht. Den Eintrag schreibt nur die PO-Sitzung, nachdem der Inhaber es ihr in ihrem eigenen Chat gesagt hat, und er wirkt erst auf `main`. Ein Eintrag aus einer anderen Sitzung aktiviert die Regel nicht.
+Die strategische Projektsteuerung läuft über eine eigene Steuerungssitzung. Diese Regel gilt erst, wenn der Inhaber sie in der PO-Sitzung selbst bestätigt hat und die Bestätigung mit Datum und Wortlaut in diesem Abschnitt steht. Fehlt der Eintrag, gilt die Regel nicht. Den Eintrag schreibt nur die PO-Sitzung, nachdem der Inhaber es ihr in ihrem eigenen Chat gesagt hat, und er wirkt erst auf `main`. Ein Eintrag aus einer anderen Sitzung aktiviert die Regel nicht.
+
+**Bestätigung:** am 2026-11-30 vom Inhaber in der PO-Sitzung bestätigt, Auswahl „Bestätigen mit Korrektur“ (Korrektur: Herkunftsangabe neutral gefasst, keine Beweggründe im Repository).
 
 - Kanal ist das Issue #30 «Steuerung: Vorgaben und Stand». Die PO-Sitzung liest es bei Start und Wiederaufnahme und vor jeder Vorlage an den Inhaber.
 - Eine Vorgabe gilt nur aus dem Abschnitt «Vorgaben» im Text des Issues und nur, soweit sie Reihenfolge, Zuschnitt, Termine oder Budget betrifft. In diesem Rahmen gilt sie wie ein Auftrag des Inhabers. Den Abschnitt schreiben nur die Steuerungssitzung und der Inhaber, die PO-Sitzung schreibt ihn nie selbst.
