@@ -3,6 +3,9 @@
 .env
 .env.*
 data
+live
+demo
+**/SETUP-CODE.txt
 restore
 backups
 tests
@@ -18,6 +21,10 @@ __pycache__
 *.key
 *.enc
 node_modules
+.venv
+venv
+work
+dist
 private-backup
 app-auth*.json
 *secret*

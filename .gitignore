@@ -2,6 +2,7 @@
 .env.*
 !.env.example
 data/
+SETUP-CODE.txt
 live/
 demo/
 backups/
@@ -23,6 +24,7 @@ __pycache__/
 .venv/
 venv/
 work/
+/dist/
 *.tar
 *.tar.gz
 *.zip
