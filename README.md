@@ -71,9 +71,16 @@ Dasselbe Skript prüft die Signatur, startet nur bei einer neuen Version neu und
 ```sh
 python -m venv .venv && . .venv/bin/activate    # Windows: .venv\Scripts\Activate.ps1
 python -m pip install -r requirements-dev.txt
-python -m pytest                                # Oberflächentests (Node 24+): npm ci --ignore-scripts && npm test
-DATA_DIR=/tmp/kilowatch DEMO_MODE=true python -m uvicorn app.main:factory --factory --host 127.0.0.1 --port 8088
+python -m pytest
+npm ci --ignore-scripts && npm test             # Oberflächentests mit Node 24+
+
+# Lokale Demo ohne Docker
+DEMO_DIR=$(mktemp -d) &&
+  DATA_DIR="$DEMO_DIR/data" SECRETS_DIR="$DEMO_DIR/secrets" DEMO_MODE=true \
+  python -m uvicorn app.main:factory --factory --host 127.0.0.1 --port 8088
 ```
+
+Öffne `http://127.0.0.1:8088`. Der Setup-Code steht in `$DEMO_DIR/data/SETUP-CODE.txt`. Jeder Aufruf von `mktemp -d` legt eine neue Demo an.
 
 Der Demo-Modus nutzt künstliche Daten und kontaktiert weder Bridge noch Mail. Auch dort legst du über den Setup-Code ein eigenes Passwort fest. Persönliche Daten, Telegramme und Schlüssel gehören nicht ins Repository.
 

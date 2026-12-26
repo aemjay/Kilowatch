@@ -36,7 +36,7 @@ for f in app/static/*.js; do node --check "$f"; done
 
 - **Texte:** Oberflächentexte stehen deutsch im Code (`t('…')`). Übersetzungen liegen in `app/static/i18n/{en,nb,sv,nl}.json` mit dem deutschen Text als Schlüssel. `python tools/i18n_extract.py --missing` muss für jede Sprache 0 fehlende und 0 überzählige Schlüssel melden; `tests/test_i18n.py` prüft das.
 - **Doku:** deutsch unter `docs/`, bei Verhaltensänderungen mitpflegen (API, Bedienung, Datenmodell, Benachrichtigungen, Prüfprotokoll).
-- **Demo-Modus** zum Ausprobieren und für Screenshots: `DATA_DIR=<leerer Ordner> DEMO_MODE=true python -m uvicorn app.main:factory --factory --host 127.0.0.1 --port 8088`. Den Setup-Code zeigt `<DATA_DIR>/SETUP-CODE.txt`.
+- **Demo-Modus** zum Ausprobieren und für Screenshots wie in der [Entwicklungsanleitung](README.md#entwickeln) starten. Ohne Docker neben `DATA_DIR` auch `SECRETS_DIR` auf einen eigenen beschreibbaren Ordner setzen.
 - **Datenbank:** Schemaänderungen kommen als neuer Eintrag in `MIGRATIONS` in `app/storage.py`; `SCHEMA_VERSION` ergibt sich daraus. Vor jeder Migration entsteht automatisch eine Sicherung.
 
 ## Release
